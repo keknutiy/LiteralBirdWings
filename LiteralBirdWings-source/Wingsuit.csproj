@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>BirdWings</AssemblyName>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <LibDir Condition="'$(LibDir)'==''">lib</LibDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(LibDir)/*.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="assets/mesh.bin" LogicalName="mesh" />
+    <EmbeddedResource Include="assets/icon.bin" LogicalName="icon" />
+    <EmbeddedResource Include="assets/palette.bin" LogicalName="palette" />
+    <EmbeddedResource Include="assets/hud.bin" LogicalName="hud" />
+    <EmbeddedResource Include="assets/head.bin" LogicalName="head" />
+  </ItemGroup>
+</Project>
